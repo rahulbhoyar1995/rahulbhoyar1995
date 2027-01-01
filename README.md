@@ -2,9 +2,9 @@
 
 # Rahul Bhoyar
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=6C63FF&center=true&vCenter=true&width=600&lines=AI+Engineer+%7C+GenAI+Specialist;Multi-Agent+Systems+Builder;RAG+%26+LLM+Fine-Tuning;Software+Professional)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=6C63FF&center=true&vCenter=true&width=600&lines=Senior+AI+Architect;Multi-Agent+Systems+%26+Agentic+AI;RAG%2C+GraphRAG+%26+LLM+Fine-Tuning;Enterprise+AI+Transformation)](https://git.io/typing-svg)
 
-**AI & Software Professional&nbsp;·&nbsp;Generative AI Specialist&nbsp;·&nbsp;MBA in Artificial Intelligence**
+**Senior AI Architect&nbsp;·&nbsp;Generative & Agentic AI&nbsp;·&nbsp;MBA in Artificial Intelligence**
 
 [![GitHub followers](https://img.shields.io/github/followers/rahulbhoyar1995?style=flat-square&color=6C63FF&label=Followers)](https://github.com/rahulbhoyar1995)
 ![Profile views](https://komarev.com/ghpvc/?username=rahulbhoyar1995&color=6C63FF&style=flat-square&label=Profile+Views)
@@ -21,20 +21,19 @@
 
 ## 👨‍💻 About Me
 
-I'm an **AI & Software Professional** with 8+ years of experience across **Full-Stack Development, Data Engineering, Machine Learning, and Deep Learning**.
+I'm a **Senior AI Architect** with over nine years of experience designing, building and running **enterprise-grade AI systems**, from requirements and solution architecture through to deployment, governance and adoption.
 
-My career began with building scalable backend & frontend systems, but for the last five years I've focused deeply on **AI, NLP, Deep Learning, Generative AI, and Agentic AI**.
+I'm currently a Senior AI Engineer at **Scope Ratings** in Frankfurt, leading the firm-wide **AI transformation of the credit rating process** at an ESMA-registered European credit rating agency.
 
-Currently, I lead research in **Generative AI, Multi-agent Systems, and Transformer-based architectures**, applying frameworks like **LangGraph, GraphRAG, and multi-modal reasoning**.
+Before that, I built multi-agent and knowledge graph platforms at **Publicis Sapient** and worked as an AI Research Engineer at **TU Berlin** and the **German Research Center for Artificial Intelligence (DFKI)**. My career began in full-stack development and data engineering.
 
-I've designed and deployed **production-grade AI solutions** across industries including **Education, LegalTech, Healthcare, Finance, and Research**, with recent focus on:
+I've delivered production AI across **financial services, consumer goods, legal, healthcare, telecommunications and education**, with a focus on:
 
-* 🔹 Multi-agent & multi-modal architectures
-* 🔹 Fine-tuning & deploying LLMs
-* 🔹 Retrieval-Augmented Generation (RAG) pipelines
-* 🔹 AI-driven product strategy
-
-My strength lies in combining **hands-on AI system design** with **cross-functional collaboration** to deliver scalable and impactful AI solutions.
+* 🔹 Multi-agent systems and agent harness engineering
+* 🔹 RAG, GraphRAG and knowledge graphs
+* 🔹 LLM fine-tuning, evaluation and LLMOps
+* 🔹 Responsible AI, guardrails and governance (EU AI Act, GDPR)
+* 🔹 Cloud-native AI platforms on AWS and Microsoft Azure
 
 ---
 
@@ -71,8 +70,12 @@ My strength lies in combining **hands-on AI system design** with **cross-functio
 
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logoColor=white)
 ![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logoColor=white)
+![LangSmith](https://img.shields.io/badge/LangSmith-1C3C3C?style=for-the-badge&logoColor=white)
 ![LlamaIndex](https://img.shields.io/badge/LlamaIndex-000000?style=for-the-badge&logoColor=white)
 ![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
+![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white)
+![MCP](https://img.shields.io/badge/MCP-000000?style=for-the-badge&logo=modelcontextprotocol&logoColor=white)
+![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white)
 ![FAISS](https://img.shields.io/badge/FAISS-4285F4?style=for-the-badge&logoColor=white)
 ![Pinecone](https://img.shields.io/badge/Pinecone-000000?style=for-the-badge&logoColor=white)
 
@@ -99,10 +102,21 @@ My strength lies in combining **hands-on AI system design** with **cross-functio
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logoColor=white)
 ![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white)
 
+**🗄️ Data Engineering & Databases**
+
+![Apache Airflow](https://img.shields.io/badge/Apache%20Airflow-017CEE?style=for-the-badge&logo=apacheairflow&logoColor=white)
+![Apache Spark](https://img.shields.io/badge/Apache%20Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white)
+![Apache Kafka](https://img.shields.io/badge/Apache%20Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Neo4j](https://img.shields.io/badge/Neo4j-4581C3?style=for-the-badge&logo=neo4j&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-FF4438?style=for-the-badge&logo=redis&logoColor=white)
+
 **☁️ DevOps & Cloud**
 
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-844FBA?style=for-the-badge&logo=terraform&logoColor=white)
 ![GCP](https://img.shields.io/badge/GCP-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
 ![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
