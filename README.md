@@ -131,24 +131,29 @@ My strength lies in combining **hands-on AI system design** with **cross-functio
    *Knowledge Scaffolding Recommendation System for Supervising Term Papers.*
    In: 20th European Conference on Technology Enhanced Learning (ECTEL 2025), Springer LNCS, 15–19 September 2025, Newcastle and Durham, United Kingdom.
    **Acceptance Ratio:** 27% | **Conference Rank:** B
-   🔗 [Read Paper](https://link.springer.com/chapter/10.1007/978-3-032-03870-8_10)
+   🔗 [Read Paper](https://link.springer.com/chapter/10.1007/978-3-032-03870-8_10) | 📄 [PDF](https://rahulbhoyar.com/data/publications/2025/knowledge-scaffolding-term-papers.pdf)
 
 2. **Nghia Duong-Trung, Xia Wang, Rahul R. Bhoyar, Angelin Mary Jose, Silke Elisabeth Wrede, Lars van Rijn, Theresa Panse, Claudia de Witt, Niels Pinkwart (2025).**
+   *Kompagnon für das Verfassen von Hausarbeiten.*
+   In: 23. Fachtagung Bildungstechnologien der Gesellschaft für Informatik e.V. (DELFI 2025), 08–11 September 2025, Freiberg, Germany.
+   🔗 [Read Paper](https://doi.org/10.18420/delfi2025_47) | 📄 [PDF](https://rahulbhoyar.com/data/publications/2025/kompagnon-hausarbeiten.pdf)
+
+3. **Nghia Duong-Trung, Xia Wang, Rahul R. Bhoyar, Angelin Mary Jose, Silke Elisabeth Wrede, Lars van Rijn, Theresa Panse, Claudia de Witt, Niels Pinkwart (2025).**
    *TPRS: AI-Assisted Research Topic Refinement for Distance Learners.*
    In: 26th International Conference on Artificial Intelligence in Education (AIED 2025), 22–26 July 2025, Palermo, Italy.
    **Conference Rank:** A
-   🔗 [Read Paper](https://link.springer.com/chapter/10.1007/978-3-031-99264-3_9)
+   🔗 [Read Paper](https://link.springer.com/chapter/10.1007/978-3-031-99264-3_9) | 📄 [PDF](https://rahulbhoyar.com/data/publications/2025/tprs-topic-refinement.pdf)
 
-3. **Xia Wang, Nghia Duong-Trung, Rahul R. Bhoyar, Angelin Mary Jose (2025).**
+4. **Xia Wang, Nghia Duong-Trung, Rahul R. Bhoyar, Angelin Mary Jose (2025).**
    *LLM-based Literature Recommender System in Higher Education — A Case Study of Supervising Students' Term Papers.*
    In: 2nd International Workshop on Generative AI and Learning Analytics (GenAI-LA), 15th International Learning Analytics and Knowledge Conference (LAK 2025), 3–7 March 2025, Dublin, Ireland.
    **Conference Rank:** A
-   🔗 [Read Paper](https://ceur-ws.org/Vol-3994/paper4.pdf)
+   🔗 [Read Paper](https://ceur-ws.org/Vol-3994/paper4.pdf) | 📄 [PDF](https://rahulbhoyar.com/data/publications/2025/llm-literature-recommender.pdf)
 
-4. **Rahul Rajkumar Bhoyar, Xia Wang, Nghia Duong-Trung (2024).**
+5. **Rahul Rajkumar Bhoyar, Xia Wang, Nghia Duong-Trung (2024).**
    *KaggleGPT: Prompt-based Recommender System for Efficient Dataset Discovery.*
    In: EduRS - Recommender Systems in Education at DELFI Conference on Educational Technologies, 09–11 September 2024, Fulda, Germany.
-   🔗 [Read Paper](https://dl.gi.de/items/f392a307-713f-4714-a842-f83dd2d8d755)
+   🔗 [Read Paper](https://dl.gi.de/items/f392a307-713f-4714-a842-f83dd2d8d755) | 📄 [PDF](https://rahulbhoyar.com/data/publications/2024/kagglegpt-dataset-discovery.pdf)
 
 ---
 
